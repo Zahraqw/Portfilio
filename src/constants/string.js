@@ -2,7 +2,7 @@ const STRINGS = {
   MAIN_NAME: "Zahraa",
   FULL_NAME: "Zahraa Qawariq",
   DESCRIPTION: "Frontend Developer",
-  WELCOME: "Hi, I’m ",
+  WELCOME: "Hi, I’m  ",
   MAIN_DESCRIPTION: "Portfolio of Zahraa Qawariq, Frontend Developer.",
   SHORT_DESCRIPTION:
     "Front-End Developer with <b> 3.5 years of experience </b> crafting modern,responsive, and high-performance web interfaces using React.",
